@@ -1,0 +1,8 @@
+{
+  "name": "July Week 3 Growth Report",
+  "description": "Growth Report - July Week 3",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
